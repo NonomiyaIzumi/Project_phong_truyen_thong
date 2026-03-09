@@ -20,7 +20,6 @@ Mục tiêu của giải pháp là tự động hoá tối đa các bước thu 
 - Audit trail: lưu lịch sử thay đổi, truy vết nguồn, truy vết ai chỉnh.
 
 ### 3.2 Single-model, multi-agent
-Dùng một mô hình VLM duy nhất cho toàn bộ tác vụ AI, phân tách theo nhiều agent vai trò. Các agent đều gọi chung model, khác nhau ở prompt, schema output, quy tắc kiểm soát.
 
 Model đề xuất: Qwen2.5-VL-7B-Instruct. Model hỗ trợ cả text task, image understanding, OCR, trả JSON tốt cho pipeline. 
 
@@ -165,24 +164,8 @@ Các màn hình tối thiểu
 - Email: IMAP để đọc, SMTP hoặc Google Workspace API để tạo draft, gửi
 - Observability: log tập trung, trace theo job id
 
-## 12. Lộ trình triển khai
-Phase 1, 2 đến 4 tuần
-- Collector website, email
-- Writer, spellcheck
-- Renderer DOCX
-- Dashboard preview cơ bản
 
-Phase 2, 2 đến 3 tuần
-- Facebook integration
-- Dedupe, classify
-- Workflow duyệt, audit log
-
-Phase 3, 2 đến 4 tuần
-- Grounded fact-check, warnings
-- Auto schedule send, guardrails
-- Image agent caption, OCR poster
-
-## 13. Link tải model, tài liệu
+## 12. Link tải model, tài liệu
 ```text
 Model Qwen2.5-VL-7B-Instruct (Hugging Face):
 https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct
